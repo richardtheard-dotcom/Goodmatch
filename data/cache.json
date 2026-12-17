@@ -1,0 +1,1012 @@
+{
+ "food": [
+  {
+   "ein": 421981464,
+   "strein": "42-1981464",
+   "name": "Food For One Food For All",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "K6D"
+  },
+  {
+   "ein": 853425480,
+   "strein": "85-3425480",
+   "name": "Gotham Food Pantry",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 223051396,
+   "strein": "22-3051396",
+   "name": "Ossining Food Pantry",
+   "city": "Ossining",
+   "state": "NY",
+   "ntee_code": "P60Z"
+  },
+  {
+   "ein": 850792257,
+   "strein": "85-0792257",
+   "name": "Food 1st Foundation",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "M20"
+  },
+  {
+   "ein": 113223996,
+   "strein": "11-3223996",
+   "name": "Montauk Food Pantry",
+   "city": "Montauk",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 453122327,
+   "strein": "45-3122327",
+   "name": "Lowville Food Pantry",
+   "city": "Lowville",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 900706845,
+   "strein": "90-0706845",
+   "name": "Wilton Food Pantry",
+   "city": "Wilton",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 133635059,
+   "strein": "13-3635059",
+   "name": "Food First Incorporated",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "P20Z"
+  },
+  {
+   "ein": 331875142,
+   "strein": "33-1875142",
+   "name": "Halal Food Connections",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "K30"
+  },
+  {
+   "ein": 141747941,
+   "strein": "14-1747941",
+   "name": "Rochester Food Pantry",
+   "city": "Accord",
+   "state": "NY",
+   "ntee_code": "P99Z"
+  },
+  {
+   "ein": 475546457,
+   "strein": "47-5546457",
+   "name": "Waterville Food Pantry",
+   "city": "Waterville",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 473363061,
+   "strein": "47-3363061",
+   "name": "Heroic Food Inc",
+   "city": "Rhinebeck",
+   "state": "NY",
+   "ntee_code": "K20"
+  },
+  {
+   "ein": 471358924,
+   "strein": "47-1358924",
+   "name": "Specialty Food Foundation",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "K40"
+  },
+  {
+   "ein": 61555759,
+   "strein": "06-1555759",
+   "name": "Just Food Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "K200"
+  },
+  {
+   "ein": 854218381,
+   "strein": "85-4218381",
+   "name": "Food Hub Qalicb",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "K11"
+  },
+  {
+   "ein": 862845358,
+   "strein": "86-2845358",
+   "name": "Ashford Food Pantry",
+   "city": "West Valley",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 263230118,
+   "strein": "26-3230118",
+   "name": "Food For Humanity",
+   "city": "Maybrook",
+   "state": "NY",
+   "ntee_code": "P50"
+  },
+  {
+   "ein": 394441294,
+   "strein": "39-4441294",
+   "name": "Food Sospeso Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "K30"
+  },
+  {
+   "ein": 453027843,
+   "strein": "45-3027843",
+   "name": "Forestville Food Pantry",
+   "city": "Forestville",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 861511332,
+   "strein": "86-1511332",
+   "name": "Hartwick Food Pantry",
+   "city": "Hartwick",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 320498562,
+   "strein": "32-0498562",
+   "name": "Lighthouse Food Pantry",
+   "city": "Duanesburg",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 862239919,
+   "strein": "86-2239919",
+   "name": "Marion Food Pantry",
+   "city": "Marion",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 845053296,
+   "strein": "84-5053296",
+   "name": "Newark Food Closet",
+   "city": "Lyons",
+   "state": "NY",
+   "ntee_code": "K31"
+  },
+  {
+   "ein": 201383484,
+   "strein": "20-1383484",
+   "name": "Ontario Food Pantry",
+   "city": "Ontario",
+   "state": "NY",
+   "ntee_code": "K30"
+  },
+  {
+   "ein": 465287269,
+   "strein": "46-5287269",
+   "name": "Rosendale Food Pantry",
+   "city": "Tillson",
+   "state": "NY",
+   "ntee_code": "K31"
+  }
+ ],
+ "housing": [
+  {
+   "ein": 133688840,
+   "strein": "13-3688840",
+   "name": "Housing 2000 Housing Development Fund Corp",
+   "city": "Bronx",
+   "state": "NY",
+   "ntee_code": "L200"
+  },
+  {
+   "ein": 161386456,
+   "strein": "16-1386456",
+   "name": "Housing Opportunities Housing Development Fund Corporation",
+   "city": "Rochester",
+   "state": "NY",
+   "ntee_code": "L20Z"
+  },
+  {
+   "ein": 274501309,
+   "strein": "27-4501309",
+   "name": "Housing Initiative Housing Development Fund Corporation",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "L21"
+  },
+  {
+   "ein": 271642425,
+   "strein": "27-1642425",
+   "name": "Caritas Housing Corporation",
+   "city": "Hicksville",
+   "state": "NY",
+   "ntee_code": "L12"
+  },
+  {
+   "ein": 472784472,
+   "strein": "47-2784472",
+   "name": "Canary Housing Inc",
+   "city": "Tully",
+   "state": "NY",
+   "ntee_code": "L20"
+  },
+  {
+   "ein": 832385009,
+   "strein": "83-2385009",
+   "name": "Housing Works Claremont Housing Development Fund Corporation",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "L99"
+  },
+  {
+   "ein": 300055829,
+   "strein": "30-0055829",
+   "name": "Housing Works Harlem Housing Development Fund Corporation",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "L20"
+  },
+  {
+   "ein": 133176952,
+   "strein": "13-3176952",
+   "name": "Nazareth Housing Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "L200"
+  },
+  {
+   "ein": 133076810,
+   "strein": "13-3076810",
+   "name": "Aquinas Housing Corporation",
+   "city": "Bronx",
+   "state": "NY",
+   "ntee_code": "L20Z"
+  },
+  {
+   "ein": 453615582,
+   "strein": "45-3615582",
+   "name": "Division Housing Corporation",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "L21"
+  },
+  {
+   "ein": 161132971,
+   "strein": "16-1132971",
+   "name": "Stoneleigh Housing Inc",
+   "city": "Canastota",
+   "state": "NY",
+   "ntee_code": "L81"
+  },
+  {
+   "ein": 862220225,
+   "strein": "86-2220225",
+   "name": "Housing Line Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "L30"
+  },
+  {
+   "ein": 133723566,
+   "strein": "13-3723566",
+   "name": "Dowling Housing Corp",
+   "city": "Sparkill",
+   "state": "NY",
+   "ntee_code": "P190"
+  },
+  {
+   "ein": 812013546,
+   "strein": "81-2013546",
+   "name": "Housing Rights Initiative",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "L80"
+  },
+  {
+   "ein": 161086304,
+   "strein": "16-1086304",
+   "name": "Frontier Housing Corporation",
+   "city": "Dexter",
+   "state": "NY",
+   "ntee_code": "L80Z"
+  },
+  {
+   "ein": 112356150,
+   "strein": "11-2356150",
+   "name": "Housing Help Inc",
+   "city": "E Northport",
+   "state": "NY",
+   "ntee_code": "L20Z"
+  },
+  {
+   "ein": 237259558,
+   "strein": "23-7259558",
+   "name": "Creek Housing Corporation",
+   "city": "Manlius",
+   "state": "NY",
+   "ntee_code": "L22Z"
+  },
+  {
+   "ein": 821004887,
+   "strein": "82-1004887",
+   "name": "Health & Housing Consortium",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "P01"
+  },
+  {
+   "ein": 272862603,
+   "strein": "27-2862603",
+   "name": "Housing Advantage Inc",
+   "city": "Rochester",
+   "state": "NY",
+   "ntee_code": "I20"
+  },
+  {
+   "ein": 113583988,
+   "strein": "11-3583988",
+   "name": "Gateway Housing Corporation",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "L21"
+  },
+  {
+   "ein": 141632619,
+   "strein": "14-1632619",
+   "name": "Burchacon Housing Inc",
+   "city": "Malone",
+   "state": "NY",
+   "ntee_code": "L20Z"
+  },
+  {
+   "ein": 237173177,
+   "strein": "23-7173177",
+   "name": "Seneca Housing Inc",
+   "city": "Seneca Falls",
+   "state": "NY",
+   "ntee_code": "L80"
+  },
+  {
+   "ein": 522270448,
+   "strein": "52-2270448",
+   "name": "Housing America Foundation",
+   "city": "Riverhead",
+   "state": "NY",
+   "ntee_code": "L20"
+  },
+  {
+   "ein": 237129500,
+   "strein": "23-7129500",
+   "name": "Cambray Housing Corporation",
+   "city": "Gouverneur",
+   "state": "NY",
+   "ntee_code": "L202"
+  },
+  {
+   "ein": 222647802,
+   "strein": "22-2647802",
+   "name": "Louisville Housing Inc",
+   "city": "Chase Milles",
+   "state": "NY",
+   "ntee_code": "L22Z"
+  }
+ ],
+ "education": [
+  {
+   "ein": 823461869,
+   "strein": "82-3461869",
+   "name": "Delvebright Education",
+   "city": "Bayside",
+   "state": "NY",
+   "ntee_code": "B90"
+  },
+  {
+   "ein": 112073576,
+   "strein": "11-2073576",
+   "name": "Scope Education Services",
+   "city": "Smithtown",
+   "state": "NY",
+   "ntee_code": "B00A"
+  },
+  {
+   "ein": 61576405,
+   "strein": "06-1576405",
+   "name": "El Education Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B99"
+  },
+  {
+   "ein": 261525207,
+   "strein": "26-1525207",
+   "name": "Array Education Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B99"
+  },
+  {
+   "ein": 205496382,
+   "strein": "20-5496382",
+   "name": "Futures In Education",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "B12"
+  },
+  {
+   "ein": 900452757,
+   "strein": "90-0452757",
+   "name": "Heartshare Education Center",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "B28"
+  },
+  {
+   "ein": 852740460,
+   "strein": "85-2740460",
+   "name": "Skyrocket Education Inc",
+   "city": "Merrick",
+   "state": "NY",
+   "ntee_code": "B90"
+  },
+  {
+   "ein": 263497284,
+   "strein": "26-3497284",
+   "name": "Food Education Fund",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B82"
+  },
+  {
+   "ein": 134008018,
+   "strein": "13-4008018",
+   "name": "Education Clinic Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B92"
+  },
+  {
+   "ein": 842350890,
+   "strein": "84-2350890",
+   "name": "Comprehensive Education Corp",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "B90"
+  },
+  {
+   "ein": 463721466,
+   "strein": "46-3721466",
+   "name": "Chess & Education Corp",
+   "city": "Forest Hills",
+   "state": "NY",
+   "ntee_code": "B99"
+  },
+  {
+   "ein": 332605213,
+   "strein": "33-2605213",
+   "name": "Bijc Education Fund",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B90"
+  },
+  {
+   "ein": 823730873,
+   "strein": "82-3730873",
+   "name": "Middle Way Education",
+   "city": "Woodstock",
+   "state": "NY",
+   "ntee_code": "B90"
+  },
+  {
+   "ein": 237423392,
+   "strein": "23-7423392",
+   "name": "Gananda Education Corporation",
+   "city": "Macedon",
+   "state": "NY",
+   "ntee_code": "B25I"
+  },
+  {
+   "ein": 270049621,
+   "strein": "27-0049621",
+   "name": "Greece Education Foundaton",
+   "city": "Rochester",
+   "state": "NY",
+   "ntee_code": "B122"
+  },
+  {
+   "ein": 994903673,
+   "strein": "99-4903673",
+   "name": "Education Upward Inc",
+   "city": "Albany",
+   "state": "NY",
+   "ntee_code": "B12"
+  },
+  {
+   "ein": 474963153,
+   "strein": "47-4963153",
+   "name": "Humans For Education",
+   "city": "Rochester",
+   "state": "NY",
+   "ntee_code": "B20"
+  },
+  {
+   "ein": 237005563,
+   "strein": "23-7005563",
+   "name": "Aafa Education Foundation",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B82"
+  },
+  {
+   "ein": 851441628,
+   "strein": "85-1441628",
+   "name": "Ascenders Education Advocates",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B90"
+  },
+  {
+   "ein": 923558229,
+   "strein": "92-3558229",
+   "name": "Collaboration Education Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B90"
+  },
+  {
+   "ein": 800574679,
+   "strein": "80-0574679",
+   "name": "Cbit Education Inc",
+   "city": "Garden City",
+   "state": "NY",
+   "ntee_code": "B116"
+  },
+  {
+   "ein": 510537926,
+   "strein": "51-0537926",
+   "name": "Homer Education Foundation",
+   "city": "Tully",
+   "state": "NY",
+   "ntee_code": "B82"
+  },
+  {
+   "ein": 770686330,
+   "strein": "77-0686330",
+   "name": "Kilimanjaro Education Foundation",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B122"
+  },
+  {
+   "ein": 10645907,
+   "strein": "01-0645907",
+   "name": "Life Education Foundation",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "B82"
+  },
+  {
+   "ein": 992077212,
+   "strein": "99-2077212",
+   "name": "Impactful Education Inc",
+   "city": "Saratoga Spgs",
+   "state": "NY",
+   "ntee_code": "B80"
+  }
+ ],
+ "animals": [
+  {
+   "ein": 133592766,
+   "strein": "13-3592766",
+   "name": "Animal Project",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "C99Z"
+  },
+  {
+   "ein": 42718182,
+   "strein": "04-2718182",
+   "name": "World Animal Protection",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "D200"
+  },
+  {
+   "ein": 116101487,
+   "strein": "11-6101487",
+   "name": "Animal Haven Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "D200"
+  },
+  {
+   "ein": 134198927,
+   "strein": "13-4198927",
+   "name": "Animal Nation Inc",
+   "city": "South Salem",
+   "state": "NY",
+   "ntee_code": "D34"
+  },
+  {
+   "ein": 465633984,
+   "strein": "46-5633984",
+   "name": "Catskill Animal Rescue",
+   "city": "Ferndale",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 273491690,
+   "strein": "27-3491690",
+   "name": "Animal Manor Inc",
+   "city": "Huguenot",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 871800697,
+   "strein": "87-1800697",
+   "name": "Animal Adoption Center",
+   "city": "Fresh Meadows",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 992215540,
+   "strein": "99-2215540",
+   "name": "Namigni Animal Sanctuary",
+   "city": "Sag Harbor",
+   "state": "NY",
+   "ntee_code": "D11"
+  },
+  {
+   "ein": 922323056,
+   "strein": "92-2323056",
+   "name": "Abc Animal Rescue",
+   "city": "Ballston Spa",
+   "state": "NY",
+   "ntee_code": "D11"
+  },
+  {
+   "ein": 831208461,
+   "strein": "83-1208461",
+   "name": "Adirondack Animal Coalition",
+   "city": "Owls Head",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 474583980,
+   "strein": "47-4583980",
+   "name": "Akwesasne Animal Society",
+   "city": "Akwesasne",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 462348582,
+   "strein": "46-2348582",
+   "name": "Animal Ashram Corp",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 474444996,
+   "strein": "47-4444996",
+   "name": "Animal Preservation Alliance",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 994815367,
+   "strein": "99-4815367",
+   "name": "Animal Rescue Angels",
+   "city": "Bronx",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 472473187,
+   "strein": "47-2473187",
+   "name": "Animal Wingdom Inc",
+   "city": "Staten Island",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 883744385,
+   "strein": "88-3744385",
+   "name": "Empawthy Animal Rescue",
+   "city": "Cohoes",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 141832820,
+   "strein": "14-1832820",
+   "name": "Animal Coalition Team Inc",
+   "city": "Salt Point",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 813109559,
+   "strein": "81-3109559",
+   "name": "Animal Defense Partnership Inc",
+   "city": "Ardsley",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 822923006,
+   "strein": "82-2923006",
+   "name": "Animal Rescues Charity Inc",
+   "city": "Jericho",
+   "state": "NY",
+   "ntee_code": "D12"
+  },
+  {
+   "ein": 135505367,
+   "strein": "13-5505367",
+   "name": "The Animal Medical Center",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "D400"
+  },
+  {
+   "ein": 161614791,
+   "strein": "16-1614791",
+   "name": "Speak Animal Hospital Pc",
+   "city": "Binghamton",
+   "state": "NY",
+   "ntee_code": "D40"
+  },
+  {
+   "ein": 141827972,
+   "strein": "14-1827972",
+   "name": "Catskill Animal Sanctuary Inc",
+   "city": "Saugerties",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 463287833,
+   "strein": "46-3287833",
+   "name": "Ama Animal Rescue Incorporated",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "D99"
+  },
+  {
+   "ein": 821945952,
+   "strein": "82-1945952",
+   "name": "Astoria Animal Society Inc",
+   "city": "Astoria",
+   "state": "NY",
+   "ntee_code": "D20"
+  },
+  {
+   "ein": 461354684,
+   "strein": "46-1354684",
+   "name": "Badass Animal Rescue Inc",
+   "city": "Brooklyn",
+   "state": "NY",
+   "ntee_code": "D20"
+  }
+ ],
+ "environment": [
+  {
+   "ein": 200231609,
+   "strein": "20-0231609",
+   "name": "Environment Next Inc",
+   "city": "East Aurora",
+   "state": "NY",
+   "ntee_code": "C35"
+  },
+  {
+   "ein": 133181290,
+   "strein": "13-3181290",
+   "name": "Orange Environment Inc",
+   "city": "Warwick",
+   "state": "NY",
+   "ntee_code": "C01"
+  },
+  {
+   "ein": 222281152,
+   "strein": "22-2281152",
+   "name": "New Environment Institute Incorporated",
+   "city": "Syracuse",
+   "state": "NY",
+   "ntee_code": "C200"
+  },
+  {
+   "ein": 474985679,
+   "strein": "47-4985679",
+   "name": "Save Our Environment Limited",
+   "city": "Attica",
+   "state": "NY",
+   "ntee_code": "C99"
+  },
+  {
+   "ein": 132765465,
+   "strein": "13-2765465",
+   "name": "Council On The Environment Inc",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "C300"
+  },
+  {
+   "ein": 800885946,
+   "strein": "80-0885946",
+   "name": "Mamaroneck Coastal Environment Coalition Inc",
+   "city": "Larchmont",
+   "state": "NY",
+   "ntee_code": "C34"
+  },
+  {
+   "ein": 522152076,
+   "strein": "52-2152076",
+   "name": "Stable Environment Equine Rehabilitation Inc",
+   "city": "East Hampton",
+   "state": "NY",
+   "ntee_code": "D99"
+  },
+  {
+   "ein": 112983418,
+   "strein": "11-2983418",
+   "name": "Citizens Campaign Fund For The Environment",
+   "city": "Farmingdale",
+   "state": "NY",
+   "ntee_code": "C010"
+  },
+  {
+   "ein": 208817646,
+   "strein": "20-8817646",
+   "name": "Environmental Grantmakers Association",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "C99"
+  },
+  {
+   "ein": 112435519,
+   "strein": "11-2435519",
+   "name": "New York Water Environment Association Inc",
+   "city": "Syracuse",
+   "state": "NY",
+   "ntee_code": "C022"
+  },
+  {
+   "ein": 760778266,
+   "strein": "76-0778266",
+   "name": "Sensible Action For Growth And Environment",
+   "city": "Woodstock",
+   "state": "NY",
+   "ntee_code": "C01"
+  },
+  {
+   "ein": 116107128,
+   "strein": "11-6107128",
+   "name": "Environmental Defense Fund Incorporated",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "C600"
+  },
+  {
+   "ein": 900080500,
+   "strein": "90-0080500",
+   "name": "Environmental Defense Action Fund",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "C30"
+  },
+  {
+   "ein": 222360736,
+   "strein": "22-2360736",
+   "name": "Environmental Advocates Ny Inc",
+   "city": "Albany",
+   "state": "NY",
+   "ntee_code": "C052"
+  },
+  {
+   "ein": 112977549,
+   "strein": "11-2977549",
+   "name": "Seatuck Environmental Assn Inc",
+   "city": "Islip",
+   "state": "NY",
+   "ntee_code": "C300"
+  },
+  {
+   "ein": 161374219,
+   "strein": "16-1374219",
+   "name": "Onondaga Environmental Institute Inc",
+   "city": "Dewitt",
+   "state": "NY",
+   "ntee_code": "C023"
+  },
+  {
+   "ein": 113556686,
+   "strein": "11-3556686",
+   "name": "Grassroots Environmental Education Inc",
+   "city": "Port Washington",
+   "state": "NY",
+   "ntee_code": "C60"
+  },
+  {
+   "ein": 132735491,
+   "strein": "13-2735491",
+   "name": "Sheldrake Environmental Center Inc",
+   "city": "Larchmont",
+   "state": "NY",
+   "ntee_code": "C600"
+  },
+  {
+   "ein": 133990144,
+   "strein": "13-3990144",
+   "name": "Environmental Simulation Center Ltd",
+   "city": "New York",
+   "state": "NY",
+   "ntee_code": "C99"
+  },
+  {
+   "ein": 133209156,
+   "strein": "13-3209156",
+   "name": "Purchase Environmental Protective Association",
+   "city": "Purchase",
+   "state": "NY",
+   "ntee_code": "C300"
+  },
+  {
+   "ein": 223113687,
+   "strein": "22-3113687",
+   "name": "Citizens Environmental Coalition Inc",
+   "city": "Cuddebackvlle",
+   "state": "NY",
+   "ntee_code": "C99Z"
+  },
+  {
+   "ein": 161596861,
+   "strein": "16-1596861",
+   "name": "Cornerstone Environmental Conservancy Corporation",
+   "city": "Rochester",
+   "state": "NY",
+   "ntee_code": "C300"
+  },
+  {
+   "ein": 994166984,
+   "strein": "99-4166984",
+   "name": "Environmental Data Institute Inc",
+   "city": "Shoreham",
+   "state": "NY",
+   "ntee_code": "C05"
+  },
+  {
+   "ein": 113296724,
+   "strein": "11-3296724",
+   "name": "Envision Environmental Media Center",
+   "city": "Sag Harbor",
+   "state": "NY",
+   "ntee_code": "C35"
+  },
+  {
+   "ein": 261737753,
+   "strein": "26-1737753",
+   "name": "Harbor Environmental Patrol Inc",
+   "city": "Valley Stream",
+   "state": "NY",
+   "ntee_code": "C20"
+  }
+ ]
+}

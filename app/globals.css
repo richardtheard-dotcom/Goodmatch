@@ -1,26 +1,19 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-pine: #1F4D3A;
+  --color-pine-dark: #143326;
+  --color-cream: #FBF6EC;
+  --color-ember: #D9622B;
+  --color-cranberry: #A3243B;
+  --color-gold: #E8B04B;
+  --color-ink: #1E2420;
+  --color-verified: #2E7D4F;
+  --color-sample: #7A5BA8;
+  --font-display: var(--font-fraunces), serif;
+  --font-sans: var(--font-inter), sans-serif;
+  --radius-tag: 1.25rem;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+body { background: var(--color-cream); color: var(--color-ink); font-size: 16px; line-height: 1.6; font-family: var(--font-sans); }
+.tag-card { position: relative; }
+.tag-card::before { content: ""; position: absolute; top: 14px; left: 14px; width: 12px; height: 12px; border-radius: 50%; background: var(--color-cream); box-shadow: inset 0 0 0 2px #d9d2c2; }

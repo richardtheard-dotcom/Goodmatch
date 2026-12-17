@@ -1,0 +1,10 @@
+{
+  "_README": "Key = EIN as a string. Fill website/donateUrl/mission BY HAND from the org's own site, and set checkedOn. Leave a field out if unknown. All opportunities here are SAMPLES (isSample: true).",
+  "853425480": {
+    "website": "", "donateUrl": "", "mission": "", "checkedOn": "",
+    "opportunities": [
+      { "type": "time", "title": "Saturday sorting shift", "details": "Sample opportunity: confirm with the org", "isSample": true },
+      { "type": "things", "title": "Canned goods drive", "details": "Sample opportunity: confirm with the org", "isSample": true }
+    ]
+  }
+}
